@@ -17,4 +17,4 @@ cryptography==45.0.3
 
 # -- Despliegue en la nube (Docker / Render) --
 gunicorn>=23.0.0
-whitenoise>=6.9.0
+whitenoise>=6.12.0
